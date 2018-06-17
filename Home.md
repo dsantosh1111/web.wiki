@@ -1,2 +1,2 @@
 # web lab 1 documentation link:
-web/lab1/documentation/web_LAB1.pdf
+## [lab1](web/lab1/documentation/web_LAB1.pdf)
